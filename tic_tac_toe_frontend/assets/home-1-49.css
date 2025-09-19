@@ -1,0 +1,22 @@
+#home-1-49 {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Absolute placements derived from the JSON converted to the frame-local coords:
+   Since Figma frame x/y were negative, coordinates have been normalized by adding offsets so that (frame.x, frame.y) maps to (0,0).
+   In this export, explicit inline styles on elements carry their left/top; this file can host hover/focus effects if needed. */
+
+/* Hover effects (not specified, but safe and subtle for tappables) */
+.style-16:hover { filter: brightness(0.95); }
+.style-9:hover { filter: brightness(0.98); }
+.style-17:hover { transform: translateY(-1px); transition: transform 150ms ease; }
+
+/* Ensure text rendering consistency */
+.typo-5, .typo-6, .typo-7, .typo-8, .typo-9, .typo-10, .typo-11 {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure the bottom bar group overlays above cards as per z-index order in Figma */
+#home-1-49 > div { position: absolute; }
